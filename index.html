@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="SocialMiila | Social media e design em São Paulo. Orçamento, portfólio e contato.">
+<title>Studio Social Mila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Layout: inspirado na capa do portfólio. Fundo creme com raios suaves, títulos em Cinzel vinho, botões vinho e creme alternados, verde e lilás só como selo. Visual único da marca, igual em tema claro e escuro. */
+:root{
+  --creme:#F4EBC8;
+  --creme-claro:#FAF4DD;
+  --raio:#EFE5BF;
+  --vinho:#7A1E24;
+  --vinho-escuro:#5E151A;
+  --verde:#A9C4A0;
+  --lilas:#C9B6D9;
+  --sombra:rgba(94,21,26,.18);
+  --titulo:"Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --texto:"Playfair Display", Georgia, "Times New Roman", serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{min-height:100%}
+body{
+  background-color:var(--creme);
+  background-image:
+    repeating-conic-gradient(from 0deg at 50% -8%, var(--raio) 0deg 7deg, transparent 7deg 18deg);
+  background-attachment:fixed;
+  color:var(--vinho);
+  font-family:var(--texto);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:440px;
+  margin:0 auto;
+  padding-block:56px 40px;
+  padding-left:max(20px, env(safe-area-inset-left, 0px));
+  padding-right:max(20px, env(safe-area-inset-right, 0px));
+  display:flex;flex-direction:column;align-items:center;gap:30px;
+}
+.topo{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.arroba{margin:0;font-style:italic;font-size:16px;color:var(--vinho)}
+h1{
+  margin:0;
+  font-family:var(--titulo);font-weight:500;
+  font-size:clamp(40px, 12vw, 54px);
+  letter-spacing:.02em;line-height:1;
+  text-wrap:balance;
+}
+.fio{width:64px;height:1px;background:var(--vinho);opacity:.45;margin:10px 0 4px}
+.cargo{
+  margin:0;font-family:var(--titulo);font-size:12px;letter-spacing:.28em;text-transform:uppercase;
+}
+.frase{margin:10px 0 0;font-style:italic;font-size:17px;max-width:30ch;text-wrap:balance}
+.links{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:14px}
+.btn{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  width:100%;padding:18px 24px;border-radius:999px;
+  background:var(--vinho);color:var(--creme-claro);
+  text-decoration:none;
+  font-family:var(--titulo);font-weight:500;font-size:15px;letter-spacing:.12em;text-transform:uppercase;
+  box-shadow:0 6px 18px var(--sombra);
+  transition:transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.btn small{font-family:var(--texto);text-transform:none;letter-spacing:0;font-style:italic;font-size:14px;font-weight:400;opacity:.85}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px var(--sombra)}
+.btn:focus-visible{outline:2px solid var(--vinho);outline-offset:4px}
+.btn.claro{background:var(--creme-claro);color:var(--vinho);border:1.5px solid var(--vinho);box-shadow:none}
+.btn.claro:hover{background:#fff8e4}
+.btn .seta{font-family:var(--texto);font-size:20px;line-height:1;letter-spacing:0}
+.selo{
+  display:inline-block;margin-left:6px;padding:3px 10px;border-radius:999px;vertical-align:2px;
+  font-family:var(--texto);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:none;font-style:normal;
+  background:var(--lilas);color:var(--vinho-escuro);
+}
+.selo.verde{background:var(--verde)}
+.contato{
+  width:100%;display:flex;flex-direction:column;align-items:center;gap:8px;
+  padding-top:24px;border-top:1px solid rgba(122,30,36,.25);text-align:center;
+}
+.contato .rot{margin:0;font-family:var(--titulo);font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+.email{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.email span{font-size:16px;user-select:all;overflow-wrap:anywhere}
+.copiar{
+  font-family:var(--texto);font-size:13px;cursor:pointer;
+  background:transparent;color:var(--vinho);border:1px solid rgba(122,30,36,.5);
+  border-radius:999px;padding:5px 12px;
+}
+.copiar:hover{background:rgba(122,30,36,.06)}
+.copiar:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+.rodape{margin:4px 0 0;font-size:13px;font-style:italic;text-align:center}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+
+<main class="wrap">
+  <header class="topo">
+    <p class="arroba">@studiosocialmila</p>
+    <h1>SocialMiila</h1>
+    <span class="fio" aria-hidden="true"></span>
+    <p class="cargo">Social Media e Designer</p>
+    <p class="frase">Sua excelência física agora refletida no mundo digital.</p>
+  </header>
+
+  <ul class="links">
+    <li>
+      <a class="btn" href="https://wa.me/5511984369268?text=Oi%2C%20Mila!%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <span>Pedir orçamento <small>pelo WhatsApp</small></span><span class="seta" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a class="btn claro" href="https://www.behance.net/camilaalves194" target="_blank" rel="noopener">
+        <span>Portfólio <small>no Behance</small></span><span class="seta" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a class="btn" href="https://wa.me/5511984369268?text=Oi%2C%20Mila!%20Quero%20entrar%20na%20lista%20dos%20templates%20de%20Canva." target="_blank" rel="noopener">
+        <span>Templates de Canva<span class="selo">em breve</span></span><span class="seta" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a class="btn claro" href="https://www.instagram.com/studiosocialmila/" target="_blank" rel="noopener">
+        <span>Instagram<span class="selo verde">@studiosocialmila</span></span><span class="seta" aria-hidden="true">→</span>
+      </a>
+    </li>
+  </ul>
+
+  <section class="contato" aria-label="Email">
+    <p class="rot">Email</p>
+    <div class="email">
+      <span id="email">socialmiilamkt@gmail.com</span>
+      <button class="copiar" id="copiar" type="button">Copiar</button>
+    </div>
+    <p class="rodape">São Paulo · posts, carrosséis e identidade para marcas e agências</p>
+  </section>
+</main>
+
+<script>
+document.getElementById('copiar').addEventListener('click', function(){
+  var b=this, t=document.getElementById('email').textContent;
+  function ok(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1800)}
+  function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado'}
+  try{navigator.clipboard.writeText(t).then(ok,sel)}catch(e){sel()}
+});
+</script>
+
+</body>
+</html>
